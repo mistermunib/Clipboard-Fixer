@@ -1,0 +1,63 @@
+
+   ███╗   ███╗██╗███████╗████████╗███████╗██████╗ 
+   ████╗ ████║██║██╔════╝╚══██╔══╝██╔════╝██╔══██╗
+   ██╔████╔██║██║███████╗   ██║   █████╗  ██████╔╝
+   ██║╚██╔╝██║██║╚════██║   ██║   ██╔══╝  ██╔══██╗
+   ██║ ╚═╝ ██║██║███████║   ██║   ███████╗██║  ██║
+   ╚═╝     ╚═╝╚═╝╚══════╝   ╚═╝   ╚══════╝╚═╝  ╚═╝
+                                                   
+   ███╗   ███╗██╗   ██╗███╗   ██╗██╗██████╗      
+   ████╗ ████║██║   ██║████╗  ██║██║██╔══██╗     
+   ██╔████╔██║██║   ██║██╔██╗ ██║██║██████╔╝     
+   ██║╚██╔╝██║██║   ██║██║╚██╗██║██║██╔══██╗     
+   ██║ ╚═╝ ██║╚██████╔╝██║ ╚████║██║██████╔╝     
+   ╚═╝     ╚═╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═════╝      
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║               CLIPBOARD FIXER v2.0                           ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🌐 Year: 2025
+💻 Compatible: Windows 10, 11, Server 2016+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 About This Tool:
+
+This professional-grade clipboard fixer resolves all common
+clipboard issues in Windows environments, including:
+
+  • General Windows clipboard malfunctions
+  • Remote Desktop Protocol (RDP) clipboard sync issues
+  • Copy/Paste functionality failures
+  • Context menu paste option unavailability
+  • Clipboard service crashes and hangs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ Features:
+
+  ✓ Automatic issue detection
+  ✓ RDP session auto-detection
+  ✓ Smart service restart
+  ✓ Registry optimization
+  ✓ Cache clearing
+  ✓ Self-testing capability
+  ✓ Admin and non-admin modes
+  ✓ Zero third-party dependencies
+  ✓ Portable - no installation required
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 Usage Rights:
+
+Free to use and share!
+Distribute to anyone who needs it.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🙏 Enjoy the tool! Share it with others!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
